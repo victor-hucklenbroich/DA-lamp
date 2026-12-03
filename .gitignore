@@ -1,0 +1,25 @@
+# PlatformIO
+firmware/.pio/
+
+# JetBrains
+.idea/
+cmake-build-*/
+*.cmake
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Fritzing
+*.fzb
+*_autosave.fzz
+
+# General
+*.zip
+*.tar.gz
+*.rar
+*.swp
+*~
